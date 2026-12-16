@@ -1,0 +1,6 @@
+{
+  "graphs": {
+    "safeguard": "./src/graph.ts:startGraph"
+  },
+  "env": ".env"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "graph-guardrails-project",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.ts",
+    "open:langSmith": "npx --inspect @langchain/langgraph-cli dev"
+  },
+  "devDependencies": {
+    "@langchain/core": "^1.5.4",
+    "@langchain/langgraph": "^1.8.0",
+    "@langchain/openai": "^1.8.8",
+    "langchain": "^1.6.11",
+    "typescript": "^7.0.2",
+    "zod": "^4.6.7"
+  }
+}
